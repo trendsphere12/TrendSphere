@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Magazine | TrendSphere</title>
+<meta name="description" content="Every TrendSphere story in one place: reviews, essays and interviews on wearables, audio and smart home technology.">
+<meta property="og:title" content="The Magazine | TrendSphere">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7f3ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+<script src="./js/data.js" defer></script>
+<script src="./js/script.js" defer></script>
+</head>
+<body data-page="magazine">
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="site-header" id="siteHeader"></header>
+
+<main id="top">
+  <section class="wrap page-head">
+    <p class="kick">The Magazine</p>
+    <h1>Every story, in one place.</h1>
+    <p class="dek">Reviews, essays and interviews from the current issue. Search by topic or author, or browse by section.</p>
+  </section>
+
+  <section class="wrap sec">
+    <div class="filters">
+      <div class="tabs" id="tabs" aria-label="Filter stories by section"></div>
+      <div><label class="sr" for="q">Search stories</label><input class="search" id="q" type="search" placeholder="Search stories or authors" autocomplete="off"></div>
+    </div>
+    <p class="by" id="count" aria-live="polite" style="margin-bottom:1.5rem"></p>
+    <div class="cols" id="feed"></div>
+    <p class="dek" id="empty" hidden>No stories match that search. Try another word.</p>
+  </section>
+
+  <div id="nlSlot"></div>
+</main>
+
+<footer class="foot" id="siteFooter"></footer>
+</body>
+</html>
