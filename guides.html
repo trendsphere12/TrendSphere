@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guides and Rate Calculator | TrendSphere</title>
+<meta name="description" content="Compare the main ways to find freelance work, and use the free rate calculator to work out your minimum hourly rate.">
+<meta property="og:title" content="Guides and Rate Calculator | TrendSphere">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7f3ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body data-page="guides">
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="site-header" id="siteHeader"></header>
+
+<main id="top">
+  <section class="wrap page-head">
+    <p class="kick">Guides</p>
+    <h1>Four ways to find work.</h1>
+    <p class="dek">How each route works, who it suits and what to watch for. Open a guide for the full picture, then use the calculator to set your rate.</p>
+  </section>
+
+  <section class="wrap sec">
+    <div class="cols two" id="products"></div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="sec-head"><h2>Compare the routes</h2><span class="legend">Underlined cells are best in row.</span></div>
+    <div class="tbl" id="compare"></div>
+  </section>
+
+  <section class="wrap sec" id="rate">
+    <div class="sec-head"><h2>Rate calculator</h2><span class="legend">Works in any currency.</span></div>
+    <div class="calc">
+      <form class="calc-form" id="rateForm" novalidate>
+        <label>Monthly income you want<input type="number" id="rGoal" min="0" step="any" value="1000" inputmode="decimal"></label>
+        <label>Billable hours per week<input type="number" id="rHours" min="1" max="80" step="any" value="20" inputmode="decimal"></label>
+        <label>Weeks off per year<input type="number" id="rOff" min="0" max="51" step="any" value="4" inputmode="decimal"></label>
+        <label>Platform fees and taxes (%)<input type="number" id="rFee" min="0" max="99" step="any" value="15" inputmode="decimal"></label>
+      </form>
+      <div class="calc-out" aria-live="polite">
+        <p class="kick">Your minimum hourly rate</p>
+        <p class="big-n" id="rRate">0.00</p>
+        <dl>
+          <div><dt>Income needed before fees, per month</dt><dd id="rGross">0.00</dd></div>
+          <div><dt>Billable hours per month</dt><dd id="rBill">0.00</dd></div>
+          <div><dt>A 10-hour project with a 20% revision buffer</dt><dd id="rProj">0.00</dd></div>
+        </dl>
+        <div class="meter" aria-hidden="true"><i id="rMeter"></i></div>
+        <p class="keep" id="rKeep"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="sec-head"><h2>How we write these guides</h2></div>
+    <div class="method">
+      <div><b>01</b><h3>Independent</h3><p>No paid placements. Nobody pays to be mentioned or to be ranked higher.</p></div>
+      <div><b>02</b><h3>Plain language</h3><p>Every guide explains the trade-offs in words a beginner can act on.</p></div>
+      <div><b>03</b><h3>No invented numbers</h3><p>Fees and rules change, so we point you to each platform’s current terms instead of quoting figures.</p></div>
+      <div><b>04</b><h3>Updated when things change</h3><p>We revisit guides when platforms change how they work.</p></div>
+    </div>
+  </section>
+
+  <div id="nlSlot"></div>
+</main>
+
+<footer class="foot" id="siteFooter"></footer>
+</body>
+</html>
